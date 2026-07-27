@@ -54,26 +54,3 @@ Demo project: **GV-2026-014** (Mr Achyut Villa, 39 panels)
 | Deepa Menon | `deepa` | `6789` | Packing & Dispatch |
 
 ---
-
-## Quick copy for WhatsApp / email
-
-```
-Cranberry Pack & Track
-http://65.2.191.246/
-
-Nirvaas Surfaces (your company):
-  admin / Nirvaas@2026
-
-Demo (test with sample project GV-2026-014):
-  Office:  arjun / changeme  |  kavya / changeme  |  priya / changeme
-  Floor:   suresh PIN 3456  |  meena PIN 4567  |  rahul PIN 5678  |  deepa PIN 6789
-```
-
----
-
-## Notes
-
-- Demo users (`arjun`, `kavya`, etc.) share **one company** and see the **same projects**.
-- `admin` is under **Nirvaas Surfaces** only — does not see the demo project.
-- Add real users under **Team** when logged in as `admin`.
-- Server: AWS Lightsail Mumbai (~$7/month). Deploy docs: `deploy/LIGHTSAIL.md`.
