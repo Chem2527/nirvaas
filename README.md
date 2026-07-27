@@ -1,9 +1,6 @@
-# nirvaas
-
-
 # Nirvaas Surfaces — Cranberry login details
 
-Share this with your team. **Change passwords and PINs before wider use.**
+**Change passwords and PINs before wider use.**
 
 ---
 
